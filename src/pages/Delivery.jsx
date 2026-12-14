@@ -1,0 +1,9 @@
+import { CheckCircle2, MapPin, PackageCheck, Sprout } from 'lucide-react'
+import SEO from '../components/SEO'
+import WhatsAppLink from '../components/WhatsAppLink'
+
+export default function Delivery() {
+  return (
+    <><SEO title="Delivery Information" description="Plant delivery information for The Green Planet. Delivery is subject to courier acceptance, destination, and plant suitability." /><section className="legal-page legal-page--delivery section-pad"><div className="container narrow"><p className="eyebrow">Before you enquire</p><h1>Plant Delivery Information</h1><p className="legal-lead">Plant delivery may be available across India, subject to courier acceptance, destination, weather, legal restrictions, and the suitability of each plant for shipping.</p><div className="delivery-points"><div><MapPin /><h3>Location check</h3><p>Share your PIN code so the team can confirm whether an appropriate delivery service is available.</p></div><div><Sprout /><h3>Plant suitability</h3><p>Some delicate, large, or seasonal plants may not be suitable for long-distance transport.</p></div><div><PackageCheck /><h3>Dispatch details</h3><p>Available packaging and dispatch information will be shared during your enquiry.</p></div><div><CheckCircle2 /><h3>Confirmation first</h3><p>Availability and delivery feasibility must be confirmed directly before proceeding.</p></div></div><h2>What to include in your enquiry</h2><ul><li>The plant name or a screenshot</li><li>Your delivery city and PIN code</li><li>Any preferred quantity or size</li><li>Your questions about care after arrival</li></ul><WhatsAppLink className="button button--primary">Ask about plant delivery</WhatsAppLink></div></section></>
+  )
+}

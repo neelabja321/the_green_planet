@@ -1,0 +1,7 @@
+import SEO from '../components/SEO'
+
+export default function Privacy() {
+  return (
+    <><SEO title="Privacy Policy" /><section className="legal-page section-pad"><div className="container narrow"><p className="eyebrow">Website information</p><h1>Privacy Policy</h1><p className="legal-updated">Template for review before launch</p><h2>Information you choose to share</h2><p>This static website does not maintain user accounts or store form submissions. If you contact The Green Planet through WhatsApp, phone, email, or a social platform, the information you share is handled through that third-party service and used to respond to your enquiry.</p><h2>Website hosting</h2><p>The website may be hosted by Netlify. Standard technical logs such as IP address, browser information, and request timing may be processed by the hosting provider for security and service operation.</p><h2>External links</h2><p>Links to WhatsApp and social platforms open external services governed by their own privacy terms.</p><h2>Analytics and cookies</h2><p>No analytics or advertising cookies are included in the current website build. If these services are added later, this policy and any required consent controls should be updated.</p><h2>Before publishing</h2><p>Replace this template with a policy reviewed for the final business details, hosting setup, and any services added to the site.</p></div></section></>
+  )
+}

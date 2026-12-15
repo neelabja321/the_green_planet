@@ -70,6 +70,25 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="bengal-story section-pad" aria-labelledby="bengal-story-title">
+        <div className="container">
+          <Reveal className="bengal-story__panel">
+            <div className="bengal-story__media">
+              <ImageWithFallback src="/images/gallery/nursery.webp" alt="A lush nursery filled with carefully grown plants" width="900" height="1000" sizes="(max-width: 767px) 92vw, 42vw" />
+              <p lang="bn">বাড়ির কোণে একটুখানি সবুজ</p>
+            </div>
+            <div className="bengal-story__content">
+              <span className="bengal-story__monogram" lang="bn" aria-hidden="true">গ</span>
+              <p className="bengal-story__eyebrow" lang="bn">বাংলার মাটি · সবুজের টান</p>
+              <h2 id="bengal-story-title" lang="bn">গাছ পাগলের দল</h2>
+              <p className="bengal-story__lead" lang="bn">যাঁরা গাছকে শুধু সাজসজ্জা নয়, ঘরের একজন বলে মনে করেন—The Green Planet তাঁদেরই সবুজ আড্ডা। নতুন চারা থেকে স্বপ্নের বাগান, পাশে আছি আমরা।</p>
+              <p className="bengal-story__translation">A green-hearted community for people who make room for nature in everyday life.</p>
+              <WhatsAppLink message="নমস্কার The Green Planet! আমি ‘গাছ পাগলের দল’-এর একজন। গাছ ও বাগান সম্পর্কে আরও জানতে চাই।" className="button button--ivory" ariaLabel="সবুজ আড্ডায় যোগ দিতে WhatsApp খুলুন"><span lang="bn">সবুজ আড্ডায় যোগ দিন</span></WhatsAppLink>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
       <section className="categories-section section-pad">
         <div className="container">
           <Reveal><SectionHeading eyebrow="Explore the collection" title="Find the Green That Feels Like You" copy="From quiet indoor corners to abundant terraces, discover plants for every kind of space." /></Reveal>

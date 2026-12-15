@@ -13,6 +13,7 @@
   --white: #fff;
   --line: rgba(23, 63, 43, 0.14);
   --display: 'Playfair Display', Georgia, serif;
+  --bengali: 'Noto Serif Bengali', 'Nirmala UI', serif;
   --sans: 'Inter', Arial, sans-serif;
   --radius: 1.25rem;
   font-family: var(--sans);
@@ -128,6 +129,37 @@ h1 em, h2 em { font-weight: 500; }
 .intro-copy > p:not(.eyebrow) { color: var(--muted); line-height: 1.82; }
 .intro-copy .lead { color: var(--ink) !important; font-family: var(--display); font-size: 1.25rem; line-height: 1.55 !important; }
 .intro-copy .text-link { margin-top: 1rem; }
+
+/* Bengali brand story */
+.bengal-story { padding-top: 0; background: var(--ivory); }
+.bengal-story__panel { position: relative; overflow: hidden; display: grid; min-height: 560px; color: var(--ivory); border: 1px solid rgba(23,63,43,.12); border-radius: 1.5rem; background: var(--deep); box-shadow: 0 28px 70px rgba(16,45,32,.14); }
+.bengal-story__media { position: relative; min-height: 360px; overflow: hidden; }
+.bengal-story__media::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(8,35,21,.78), transparent 55%); }
+.bengal-story__media > img, .bengal-story__media > .image-fallback { width: 100%; height: 100%; object-fit: cover; }
+.bengal-story__media > p { position: absolute; z-index: 2; left: 1.5rem; right: 1.5rem; bottom: 1.25rem; margin: 0; color: rgba(255,255,255,.84); font-family: var(--bengali); font-size: .88rem; letter-spacing: .04em; }
+.bengal-story__content { position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: clamp(2rem, 6vw, 5rem); isolation: isolate; }
+.bengal-story__content::after { content: ''; position: absolute; z-index: -1; width: 210px; height: 210px; right: -105px; bottom: -110px; border: 1px solid rgba(221,232,215,.16); border-radius: 50%; box-shadow: 0 0 0 34px rgba(221,232,215,.035), 0 0 0 68px rgba(221,232,215,.025); }
+.bengal-story__monogram { position: absolute; z-index: -1; right: -.02em; top: -.26em; color: rgba(221,232,215,.055); font-family: var(--bengali); font-size: clamp(15rem, 30vw, 25rem); font-weight: 700; line-height: 1; pointer-events: none; }
+.bengal-story__eyebrow { margin-bottom: 1rem; color: #d5a487; font-family: var(--bengali); font-size: .78rem; font-weight: 600; letter-spacing: .08em; }
+.bengal-story h2 { margin-bottom: 1.25rem; color: var(--ivory); font-family: var(--bengali); font-size: clamp(3.5rem, 7vw, 6.6rem); font-weight: 600; line-height: 1.02; letter-spacing: -.035em; }
+.bengal-story__lead { max-width: 620px; margin-bottom: 1.25rem; color: rgba(255,255,255,.8); font-family: var(--bengali); font-size: 1.08rem; line-height: 1.85; }
+.bengal-story__translation { max-width: 540px; margin-bottom: 1.75rem; padding-top: 1rem; color: rgba(255,255,255,.53); border-top: 1px solid rgba(255,255,255,.14); font-size: .7rem; line-height: 1.65; letter-spacing: .05em; }
+.bengal-story .button { font-family: var(--bengali); font-size: .88rem; }
+
+@media (min-width: 768px) {
+  .bengal-story__panel { grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); }
+  .bengal-story__media { min-height: 600px; }
+}
+
+@media (max-width: 639px) {
+  .bengal-story__panel { min-height: 0; border-radius: 1.15rem; }
+  .bengal-story__media { min-height: 310px; }
+  .bengal-story__content { padding: 2rem 1.25rem 2.25rem; }
+  .bengal-story h2 { margin-bottom: 1rem; font-size: clamp(3rem, 15vw, 4rem); }
+  .bengal-story__lead { font-size: 1rem; line-height: 1.78; }
+  .bengal-story__translation { margin-bottom: 1.4rem; }
+  .bengal-story .button { width: 100%; }
+}
 
 /* Categories */
 .categories-section { background: #eaf0e5; }

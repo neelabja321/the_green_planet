@@ -1,7 +1,7 @@
 export const BUSINESS = {
   name: 'The Green Planet',
   whatsappNumber: '917044144581',
-  phone: '91XXXXXXXXXX',
+  // phone: '91XXXXXXXXXX',
   email: '',
   address: '',
   instagram: '',

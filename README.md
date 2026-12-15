@@ -167,7 +167,7 @@ public/images/
   blog/
 ```
 
-`src/assets/images/README.md` explains the mirrored source-image convention requested for future brand asset work. Demonstration image sources are documented in `IMAGE_CREDITS.md`.
+`src/assets/images/README.md` explains the mirrored source-image convention requested for future brand asset work. Demonstration image sources are documented in `IMAGE_CREDITS.md` (Unsplash) and `VERIFIED_PLANT_IMAGE_CREDITS.md` (Wikimedia Commons, with author and licence for each file). Some Commons licences, such as CC BY-SA, require visible credit to the author; replace these with your own nursery photographs before launch, or add a credits page.
 
 ## SEO and launch checklist
 

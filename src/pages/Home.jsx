@@ -33,7 +33,7 @@ export default function Home() {
     <>
       <SEO />
       <section className="home-hero">
-        <ImageWithFallback src="/images/hero/hero-main.webp" alt="Lush green plants in a serene sunlit interior" className="home-hero__image" width="1920" height="1200" loading="eager" fetchPriority="high" sizes="100vw" />
+        <ImageWithFallback src="/images/hero/hero-main.webp" alt="Dense, layered fern foliage" className="home-hero__image" width="1920" height="1200" loading="eager" fetchPriority="high" sizes="100vw" />
         <div className="home-hero__veil" />
         <motion.div className="hero-orbit hero-orbit--one" animate={reduceMotion ? {} : { y: [0, -12, 0], rotate: [-2, 2, -2] }} transition={{ repeat: Infinity, duration: 8, ease: 'easeInOut' }} />
         <motion.div className="hero-orbit hero-orbit--two" animate={reduceMotion ? {} : { y: [0, 16, 0] }} transition={{ repeat: Infinity, duration: 10, ease: 'easeInOut' }} />
@@ -56,8 +56,8 @@ export default function Home() {
       <section id="introduction" className="intro section-pad">
         <div className="container intro-grid">
           <Reveal className="intro-collage">
-            <ImageWithFallback src="/images/hero/intro-main.webp" alt="A gardener tending a collection of healthy plants" className="intro-collage__main" width="760" height="900" />
-            <ImageWithFallback src="/images/hero/intro-detail.webp" alt="Detailed green leaves" className="intro-collage__detail" width="420" height="520" />
+            <ImageWithFallback src="/images/hero/intro-main.webp" alt="A garden trowel with fresh potting soil" className="intro-collage__main" width="760" height="900" />
+            <ImageWithFallback src="/images/hero/intro-detail.webp" alt="A young plant with fresh green leaves" className="intro-collage__detail" width="420" height="520" />
             <span className="intro-seal"><b>GROW</b><i>with intention</i></span>
           </Reveal>
           <Reveal className="intro-copy" delay={0.12}>
@@ -74,7 +74,7 @@ export default function Home() {
         <div className="container">
           <Reveal className="bengal-story__panel">
             <div className="bengal-story__media">
-              <ImageWithFallback src="/images/gallery/nursery.webp" alt="A lush nursery filled with carefully grown plants" width="900" height="1000" sizes="(max-width: 767px) 92vw, 42vw" />
+              <ImageWithFallback src="/images/gallery/nursery.webp" alt="Young plants growing under a nursery greenhouse" width="900" height="1000" sizes="(max-width: 767px) 92vw, 42vw" />
               <p lang="bn">বাড়ির কোণে একটুখানি সবুজ</p>
             </div>
             <div className="bengal-story__content">
@@ -113,7 +113,7 @@ export default function Home() {
 
       <section className="why-section section-pad">
         <div className="container why-grid">
-          <Reveal className="why-image-wrap"><ImageWithFallback src="/images/hero/why-us.webp" alt="A thriving collection of plants in a thoughtfully designed garden" width="800" height="1100" /><div className="why-image-note"><MapPin size={20} /><p>Rooted in care.<br />Reaching homes across India.</p></div></Reveal>
+          <Reveal className="why-image-wrap"><ImageWithFallback src="/images/hero/why-us.webp" alt="Rows of potted plants growing in a nursery" width="800" height="1100" /><div className="why-image-note"><MapPin size={20} /><p>Rooted in care.<br />Reaching homes across India.</p></div></Reveal>
           <div className="why-content">
             <Reveal><SectionHeading eyebrow="Why The Green Planet" title="Good Gardens Begin With Good Guidance" copy="We pair plant variety with honest, useful help so that your garden has the best possible start." /></Reveal>
             <div className="advantage-list">{advantages.map(({ icon: Icon, title, copy }, index) => <Reveal key={title} className="advantage-item" delay={(index % 3) * 0.06}><span><Icon /></span><div><h3>{title}</h3><p>{copy}</p></div></Reveal>)}</div>
